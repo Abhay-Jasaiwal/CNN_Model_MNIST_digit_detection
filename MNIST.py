@@ -39,10 +39,10 @@ history = model.fit(x_train, y_train_cat, epochs=EPOCHS, batch_size=128, validat
 
 os.makedirs("models", exist_ok=True)
 model.save("models/mnist_cnn.h5")
-print("✅ Model saved to models/mnist_cnn.h5")
+print("Model saved to models/mnist_cnn.h5")
 
 test_loss, test_acc = model.evaluate(x_test, y_test_cat, verbose=0)
-print(f"\n📊 Test Accuracy: {test_acc:.4f}, Test Loss: {test_loss:.4f}")
+print(f"\nTest Accuracy: {test_acc:.4f}, Test Loss: {test_loss:.4f}")
 
 plt.figure()
 plt.plot(history.history['accuracy'], label='Train Accuracy')
@@ -95,4 +95,5 @@ def predict_digit(image_path):
     plt.title(f"Predicted Digit: {predicted_class}")
     plt.axis('off')
     plt.show()
-    print(f"✅ Predicted Digit: {predicted_class}")
+    print(f"Predicted Digit: {predicted_class}")
+
